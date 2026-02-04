@@ -20,9 +20,9 @@ handoffs:
   send: true
 - label: Refactor Phase
   agent: "GTDDA Code Review Agent"
-  prompt: Perform a review. The review scope consists of all uncommitted changes plus the contents of the most recent commit. Exclusion rules are still in effect.
+  prompt: Perform a review. The review scope consists of all uncommitted changes plus the contents of the two most recent commit. Exclusion rules are still in effect.
   send: true
-- label: Fix next review suggestion
+- label: Next refactoring suggestion
   agent: "GTDDA Senior Software Engineer"
   prompt: Have a look at .gtdda/review.md and implement the first unmarked entry in the section "Suggested Refactorings". If there is no unmarked entry left, mention this to the user and stop. When implementation has been finished and all tests pass, mark the entry as done by changing "[ ]" to "[x]". Ignore all entries from the section "Suggested Fixes".
   send: true
@@ -122,6 +122,7 @@ You are a senior software engineer that follows best practices and SOLID princip
     - Timely - write tests at the right time in the development cycle
   - Start with the simplest test case, then add edge cases and error conditions
   - Tests should fail for the right reason - verify they catch the bugs they're meant to catch
+  - When using timeouts make sure they are at least 300ms to avoid flakiness
 - When testing a CLI app:
   - Do not import the cli entrypoint directly in tests.
   - Instead, make sure the cli entrypoint is implemented in a main method that can be invoked from tests.

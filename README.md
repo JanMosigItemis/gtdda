@@ -12,6 +12,8 @@ Although the agents can be used on their own, they are designed to work together
 
 Technology specific rules are supposed to go into you copilot-instructions file. This repo provides instruction files for various technologies.
 
+The instruction files reference the ground rules file (`gtdda_general_ground_rules.md`). It should be located inside the .gtdda directory.
+
 ### Agents
 
 - **TDD Developer** (`agents/gtdda_tdd_developer.agent.md`) - Specialized agent for test-driven development workflows
@@ -22,11 +24,12 @@ Technology specific rules are supposed to go into you copilot-instructions file.
 
 ### Instructions
 
-- **TypeScript CLI Instructions** (`instructions/gttda_copilot-instructions_ts_cli.md`) - TypeScript-specific CLI development guidelines
+- **TypeScript CLI Instructions** (`instructions/gttda_copilot-instructions_ts_cli.md`) - TypeScript-specific CLI development guidelines.
+- **Java Spring Boot CLI Instructions** (`instructions/gtdda_copilot-instructions_java_sb_cli.md`) - Java-Spring-Boot-specific CLI development guidelines.
 
 ### Ground Rules
 
-- **GTDDA Ground Rules** (`gtdda_general_ground_rules.md`) - Core principles and guidelines for all agents
+- **GTDDA Ground Rules** (`gtdda_general_ground_rules.md`) - Core principles and guidelines for all agents.
 
 ## Usage
 
