@@ -1,3 +1,5 @@
+**This repository has been archived. See [Blaikistall](https://github.com/gigabitzauber/blaikistall) for further development.**
+
 # GTDDA - GitHub Copilot TDD Agents
 
 Custom GitHub Copilot agents and instructions designed to support Test-Driven Development (TDD) workflows.
